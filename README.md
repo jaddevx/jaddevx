@@ -1,16 +1,16 @@
-## Hi there 👋
+# Hey, I'm Jad 👋
 
-<!--
-**jaddevx/jaddevx** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Final-year Computer Engineering student at Ajman University, UAE.
 
-Here are some ideas to get you started:
+💻 Interested in Full Stack Development, Software Engineering, Cloud Computing, and AI.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🚀 Currently building my skills through hands-on projects and exploring new technologies.
+
+### Tech Interests
+- Full Stack Development
+- Python & AI
+- Cloud Computing
+
+### Connect with me
+- LinkedIn: (https://www.linkedin.com/in/jad-kaied-973418350/)
+  
